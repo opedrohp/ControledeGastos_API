@@ -1,0 +1,33 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Spring Boot
+*.log
+spring.log
+
+# Variáveis de ambiente (NUNCA subir isso)
+.env
+application-local.properties
+application-secrets.properties
+
+# OS
+.DS_Store
+Thumbs.db
